@@ -28,30 +28,21 @@
 ## 💻 Technical Skills
 
 **Programming Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,js" />
-
-**Frontend Development**
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
+- Python , SQL , C
 
 **Backend Development**
-<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,django" />
+- FastAPI ,RestAPIs , Sqlalchemy 
 
 **Databases**
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql" />
+- MySQL, PostgreSQL, Firebase Firestore, Supabase
 
 **AI, Machine Learning & Generative AI**
 
 `Generative AI` · `LLMs` · `RAG` · `Prompt Engineering` · `Google Gemini API` · `LangChain` · `FAISS` · `Scikit-learn` · `Sentence Transformers` · `TF-IDF` · `Semantic Similarity`
 
 **Developer Tools & Technologies**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel" />
+- Git, GitHub, OOP, Problem Solving, Jupyter Notebook, Vercel, Render
 
-`REST APIs` · `SQLAlchemy` · `JWT Authentication` · `API Integration` · `Cloud Deployment`
 
 ---
 
@@ -67,18 +58,6 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aayushi2409&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayushi2409&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aayushi2409&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ## 🤝 Let's Connect
 
@@ -86,7 +65,7 @@
   <a href="https://github.com/aayushi2409">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="linkedin.com/in/aayushi-rajput0901">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
